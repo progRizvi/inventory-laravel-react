@@ -1,0 +1,22 @@
+{
+    "Language": true,
+    "GlobalSetting": true,
+    "Currency": true,
+    "Customer": true,
+    "Media": true,
+    "Product": true,
+    "POS": true,
+    "Order": true,
+    "Supplier": true,
+    "Purchase": true,
+    "Service": true,
+    "Sales": true,
+    "Model": true,
+    "Accounts": true,
+    "Expense": true,
+    "Employee": true,
+    "Tax": true,
+    "Message": true,
+    "Report": true,
+    "Attendance": true
+}
